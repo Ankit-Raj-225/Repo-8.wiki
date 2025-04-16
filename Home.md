@@ -86,7 +86,7 @@ Design and develop a semi-automatic fruit plucking bot that is user-friendly, po
 
 # Activity 1: Functions from User and Designer Perspectives
 
-The following table outlines the functions from both the **User Perspective** and the **Designer Perspective** for **TEAM5**.
+The following table outlines the functions from both the **User Perspective** and the **Designer Perspective** for **TEAM8**.
 
 | **SL. No.** | **Functions from User Perspective** | **Functions from Designer Perspective**     |
 |-------------|------------------------------------|----------------------------------------------|
