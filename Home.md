@@ -2,11 +2,11 @@
 
 | **Sl. No** | **Name** | **Roll No** | **USN**      |
 |------------|----------|-------------|--------------|
-| 1          |Parvatappa| 9           | 01fe24bcs142    |
-| 2          |Tejas     | 11          | 01fe24bcs144    | 
-| 3          |Subhash   | 24          | 01fe24bcs094    |
-| 4          |Ankit     | 25          | 01fe24bcs095    |
-| 5          |Prithvi   | 57          | 01fe24bcs021    | 
+| 1          |Parvatappa| 209           | 01fe24bcs142    |
+| 2          |Tejas     | 211          | 01fe24bcs144    | 
+| 3          |Subhash   | 224          | 01fe24bcs094    |
+| 4          |Ankit     | 225          | 01fe24bcs095    |
+| 5          |Prithvi   | 257          | 01fe24bcs021    | 
 
 Team Guide Name---------Dr.Prasanth Sir
 
@@ -50,9 +50,9 @@ Design and develop a semi-automatic fruit plucking bot that is user-friendly, po
 - **STORING THE FRUIT**: The bot must have a storage system to collect the plucked fruits.
 - **DIFFERENT DIRECTION OF MOVEMENTS**: The bot should be able to move in multiple directions to navigate the environment and reach the fruits.
 
-## Statement:
+## Problem Statement:
 
-Design and develop a semi-automatic fruit plucking bot that is user-friendly, portable, and operates at a moderate velocity, working with a secondary battery, with less or no damage to the fruit. While adhering to a budget of ₹4000, the bot should feature a 360° rotating robotic arm. It should be compact (30CM x 30CM x 30CM), able to sense fruits within 7m, and pluck fruits at a speed of 6 fruits per minute. The bot should also be capable of detecting obstacles, securely holding the fruit, plucking it efficiently, and storing the harvested fruit. It should move in different directions to navigate its environment. The solution should balance cost-effectiveness, functionality, and automation to make fruit plucking more efficient and accessible.
+Design and develop a semi-automatic fruit plucking bot that is user-friendly, portable, and operates at a moderate velocity, working with a secondary battery, with less or no damage to the fruit. While adhering to a budget of ₹4000, the bot should feature a 360° rotating robotic arm. It should be compact (30CM x 30CM x 30CM), able to sense fruits within 7m, and pluck fruits at a speed of 6 fruits per minute. The bot should be capable of detecting obstacles, securely holding the fruit, plucking it efficiently, and storing the harvested fruit. The bot should able to move in different directions.
 
 
 
