@@ -130,7 +130,7 @@ The following table outlines the functions from both the **User Perspective** an
 # Activity 2 - Function Tree
 
 ![](https://sigmawire.net/i/03/7lfRaE.jpg)
-
+![](https://cdn.corenexis.com/view/?img=d/ap16/EMQZYJ.png)
 
 
 
