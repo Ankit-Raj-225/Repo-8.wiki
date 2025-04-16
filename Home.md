@@ -129,8 +129,7 @@ The following table outlines the functions from both the **User Perspective** an
 
 # Activity 2 - Function Tree
 
-![](https://sigmawire.net/i/03/7lfRaE.jpg)
-![](https://cdn.corenexis.com/view/?img=d/ap16/EMQZYJ.png)
+![](https://i.imghippo.com/files/SPj9830t.png)
 
 
 
@@ -179,7 +178,6 @@ The table below explains the scores assigned to each design based on specific ob
 
 
 Activity 2.1   Functional Clustering
-
 
 ![](https://sigmawire.net/i/03/YAx2r7.jpg)
 
